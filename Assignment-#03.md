@@ -1,0 +1,5 @@
+![geopackage담기](https://user-images.githubusercontent.com/112932745/191247739-894bb561-2b63-4a7d-bbd3-5dc6c450313d.png)
+![Rstudio오픈](https://user-images.githubusercontent.com/112932745/191247749-694d4e5a-8736-4157-a5b2-c545e8f363b5.png)
+![드디언](https://user-images.githubusercontent.com/112932745/191247754-f612474c-8c98-44fc-9447-978b98d77be2.png)
+![화면 캡처 2022-09-20 194009](https://user-images.githubusercontent.com/112932745/191247785-6c1287d3-044c-4966-ae96-8a9d812f2ee6.png)
+![화면 캡처 2022-09-20 201117](https://user-images.githubusercontent.com/112932745/191247790-6a8f5959-9d4a-4b1d-b692-7a24fbcc99cc.png)
